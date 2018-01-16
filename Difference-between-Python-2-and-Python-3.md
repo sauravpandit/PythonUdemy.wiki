@@ -9,3 +9,6 @@ Division operator works differently in Python3.
 
 Here are some more details
 **http://sebastianraschka.com/Articles/2014_python_2_3_key_diff.html**
+
+Jupiter Notebook Reference
+**http://nbviewer.jupyter.org/github/jmportilla/Complete-Python-Bootcamp/tree/master/**
