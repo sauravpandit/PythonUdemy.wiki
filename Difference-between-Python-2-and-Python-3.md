@@ -6,3 +6,6 @@ The support/update for Python 2 will end soon. The security update may stopped d
 Python 3 
 It was first release around 2008.
 Division operator works differently in Python3.
+
+Here are some more details
+**http://sebastianraschka.com/Articles/2014_python_2_3_key_diff.html**
