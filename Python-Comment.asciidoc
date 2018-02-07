@@ -1,0 +1,6 @@
+In Python we use *#* for single line comment.
+For multi line comment we use following syntax. It is also known as doc-string comments.
+*''' 
+Larger multi-line comment.
+Comment line 2
+'''*
