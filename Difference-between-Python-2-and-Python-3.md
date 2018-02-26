@@ -12,3 +12,6 @@ Here are some more details
 
 Jupiter Notebook Reference
 **http://nbviewer.jupyter.org/github/jmportilla/Complete-Python-Bootcamp/tree/master/**
+
+Here is nice website which will tell us the library using Python 3
+http://py3readiness.org/  
