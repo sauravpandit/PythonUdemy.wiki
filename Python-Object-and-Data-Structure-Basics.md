@@ -8,3 +8,6 @@ Here are the basic datatypes of Python
 * Tuples
 * Boolean
 * dictionary
+
+Like many other language-Python support variable.
+Python is dynamically typed language
